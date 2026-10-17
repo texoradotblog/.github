@@ -1,10 +1,10 @@
 # Texora
 
-Texora is an independent digital media and publishing platform focused on Technology and Sports. We publish fact-checked guides, technical analyses, cybersecurity fundamentals, and sports coverage designed for everyday readers and digital professionals.
+Texora is an independent digital publication delivering actionable tech intelligence. We provide expert guides on AI tools, software reviews, consumer gadgets, and cybersecurity fundamentals to accelerate your digital transition.
 
 ## Editorial Standards & Trust
 
-All published content on Texora undergoes manual research and factual verification to maintain objective, clear, and reliable information. Articles are structured to explain technical concepts and sports statistics without promotional bias or artificial fluff.
+All published content on Texora undergoes manual research and factual verification to maintain objective, clear, and reliable information. Articles are structured to explain technical concepts without promotional bias or artificial fluff.
 
 ## Primary Coverage Areas
 
@@ -14,12 +14,8 @@ All published content on Texora undergoes manual research and factual verificati
 * **Cybersecurity Basics:** Digital privacy standards, essential security setups, and threat protection principles.
 * **Gadgets & Hardware:** Architectural display breakdowns, wearable hardware evaluations, and device comparisons.
 
-### Sports
-* **Cricket:** Match tactics, player profiles, tournament schedules, and powerplay strategies.
-* **Football:** International match previews, tactical formations, team news, and tournament results.
-
 ## Entity Verification & Official Footprint
 
 * **Official Website:** https://texora.blog
 * **Entity Type:** Digital Media & Publishing Network
-* **Primary Niche Focus:** Technology, Computer Software, Cybersecurity, Sports Analytics
+* **Primary Niche Focus:** Technology, Computer Software, Cybersecurity
